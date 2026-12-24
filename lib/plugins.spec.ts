@@ -1,14 +1,14 @@
 import assert from 'node:assert';
 import { describe, it } from 'node:test';
-import { HellogLevel } from './levels.js';
+import { HellogLevel } from './levels.ts';
 import {
   HellogColorizeDefaultPlugin,
   HellogJsonDefaultPlugin,
   HellogLineBreakDefaultPlugin,
   HellogLogFormatDefaultPlugin,
   HellogPrettyDefaultPlugin,
-} from './plugins.js';
-import { SerializedError } from './errors.js';
+} from './plugins.ts';
+import type { SerializedError } from './errors.ts';
 
 describe(HellogLogFormatDefaultPlugin.name, () => {
   it("should format a message's content into a log-formatted string", () => {

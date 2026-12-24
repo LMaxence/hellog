@@ -1,5 +1,5 @@
-import { HellogLevel } from './levels.js';
-import { SerializedError } from './errors.js';
+import { HellogLevel } from './levels.ts';
+import type { SerializedError } from './errors.ts';
 
 export interface HellogMessage {
   content: string;

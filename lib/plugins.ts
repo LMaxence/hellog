@@ -1,6 +1,6 @@
-import { HellogLevel } from './levels.js';
-import { HellogMessage } from './messages.js';
-import { SerializedError } from './errors.js';
+import { HellogLevel } from './levels.ts';
+import type { HellogMessage } from './messages.ts';
+import type { SerializedError } from './errors.ts';
 
 /* node:coverage disable */
 export abstract class HellogPlugin {
