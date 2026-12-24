@@ -38,19 +38,19 @@
     "test": "NODE_NO_WARNINGS=1 node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=lcov.info --test-reporter spec --test-reporter-destination=stdout --test-coverage-include \"lib/*.ts\" --test-coverage-exclude \"lib/*.spec.ts\" --import tsx lib/*.spec.ts"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.1",
-    "@commitlint/config-conventional": "^21.2.0",
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/git": "^11.0.1",
-    "@semantic-release/npm": "^13.1.5",
-    "@tsconfig/node24": "^24.0.4",
-    "@tsconfig/strictest": "^2.0.8",
-    "@types/node": "^26.1.0",
-    "oxfmt": "^0.60.0",
-    "oxlint": "^1.73.0",
-    "semantic-release": "^25.0.5",
-    "tsx": "^4.23.0",
-    "typescript": "7.0.2"
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@semantic-release/changelog": "8.0.0",
+    "@semantic-release/git": "12.0.0",
+    "@semantic-release/npm": "14.0.1",
+    "@tsconfig/node24": "24.0.6",
+    "@tsconfig/strictest": "2.0.9",
+    "@types/node": "26.6.12",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "semantic-release": "26.0.3",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
   },
   "volta": {
     "node": "26.4.0"

@@ -1,2 +1,5 @@
 allowBuilds:
-  esbuild: set this to true or false
+  esbuild: false
+# In minutes: 3 days
+minimumReleaseAge: 4320
+saveExact: true
