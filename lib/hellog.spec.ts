@@ -1,16 +1,16 @@
 import assert from 'node:assert';
 import { describe, it, mock } from 'node:test';
-import { Hellog } from './hellog.js';
-import { HellogLevel } from './levels.js';
-import { HellogMessage } from './messages.js';
+import { Hellog } from './hellog.ts';
+import { HellogLevel } from './levels.ts';
+import type { HellogMessage } from './messages.ts';
 import {
   HellogColorizeDefaultPlugin,
   HellogLineBreakDefaultPlugin,
   HellogPlugin,
   HellogPrettyDefaultPlugin,
   HellogStdoutDefaultPlugin,
-} from './plugins.js';
-import { SerializedError } from './errors.js';
+} from './plugins.ts';
+import type { SerializedError } from './errors.ts';
 
 class StoredLogsTransportPlugin extends HellogPlugin {
   readonly logs: HellogMessage[] = [];

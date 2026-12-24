@@ -1,6 +1,6 @@
 import assert from 'node:assert';
 import { describe, it } from 'node:test';
-import { HellogMeta } from './meta.js';
+import { HellogMeta } from './meta.ts';
 
 describe(HellogMeta.name, () => {
   it('should resolve undefined source to an empty object', () => {

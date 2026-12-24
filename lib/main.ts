@@ -1,4 +1,4 @@
-import { Hellog } from './hellog.js';
+import { Hellog } from './hellog.ts';
 
 const logger = new Hellog();
 

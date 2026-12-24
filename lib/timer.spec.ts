@@ -1,6 +1,6 @@
 import assert from 'node:assert';
 import { describe, it } from 'node:test';
-import { HellogTimer } from './timer.js';
+import { HellogTimer } from './timer.ts';
 
 describe(HellogTimer.name, () => {
   it('should return a non-negative elapsed time for a started timer', () => {

@@ -1,16 +1,16 @@
 import { format } from 'node:util';
-import { serializeError } from './errors.js';
-import { HellogLevel, HellogLevelOrder } from './levels.js';
-import { HellogMeta, MetaInput } from './meta.js';
-import { HellogMessage } from './messages.js';
+import { serializeError } from './errors.ts';
+import { HellogLevel, HellogLevelOrder } from './levels.ts';
+import { HellogMeta, type MetaInput } from './meta.ts';
+import type { HellogMessage } from './messages.ts';
 import {
   HellogColorizeDefaultPlugin,
   HellogLineBreakDefaultPlugin,
   HellogPlugin,
   HellogPrettyDefaultPlugin,
   HellogStdoutDefaultPlugin,
-} from './plugins.js';
-import { HellogTimer } from './timer.js';
+} from './plugins.ts';
+import { HellogTimer } from './timer.ts';
 
 interface HellogOptions {
   level?: HellogLevel;
@@ -27,7 +27,7 @@ interface HellogOptions {
  *
  * @example
  * ```typescript
- * import { Hellog } from './hellog.js';
+ * import { Hellog } from './hellog.ts';
  * const logger = new Hellog({maxLevel: HellogLevel.ERROR});
  *
  * logger.trace('This is a trace message.');
@@ -35,7 +35,7 @@ interface HellogOptions {
  * ```
  * @example
  * ```typescript
- * import { Hellog } from './hellog.js';
+ * import { Hellog } from './hellog.ts';
  *
  * const logger = new Hellog({
  *  level: HellogLevel.ERROR,
